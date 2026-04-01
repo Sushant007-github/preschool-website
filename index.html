@@ -1,0 +1,1841 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Little Blooms Preschool & Daycare | Admissions Open 2025</title>
+<meta name="description" content="Little Blooms Preschool & Daycare – A safe, nurturing, and joyful learning environment for children aged 1–10. Enroll now in Pune, India.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700;800&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  /* ========================
+     DESIGN TOKENS
+  ======================== */
+  :root {
+    --yellow:    #FFD93D;
+    --orange:    #FF6B35;
+    --orange-lt: #FF8C5A;
+    --sky:       #4ECDC4;
+    --sky-lt:    #A8EDEA;
+    --blue:      #2D87F0;
+    --pink:      #FF6EB4;
+    --green:     #6BCB77;
+    --white:     #FFFFFF;
+    --off-white: #FFFDF5;
+    --dark:      #1A1A2E;
+    --text:      #3D3D5C;
+    --text-lt:   #7B7B9A;
+    --radius-xl: 32px;
+    --radius-lg: 20px;
+    --radius-md: 12px;
+    --shadow-sm: 0 4px 16px rgba(0,0,0,0.08);
+    --shadow-md: 0 8px 32px rgba(0,0,0,0.12);
+    --shadow-lg: 0 20px 60px rgba(0,0,0,0.15);
+    --font-head: 'Baloo 2', cursive;
+    --font-body: 'Nunito', sans-serif;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: var(--font-body);
+    color: var(--text);
+    background: var(--off-white);
+    overflow-x: hidden;
+  }
+
+  /* ========================
+     TYPOGRAPHY
+  ======================== */
+  h1, h2, h3, h4 { font-family: var(--font-head); line-height: 1.2; }
+  h1 { font-size: clamp(2.4rem, 5vw, 4rem); font-weight: 800; }
+  h2 { font-size: clamp(1.8rem, 3.5vw, 2.8rem); font-weight: 700; }
+  h3 { font-size: clamp(1.2rem, 2vw, 1.5rem); font-weight: 700; }
+  p  { line-height: 1.7; font-size: 1rem; }
+
+  /* ========================
+     UTILITY
+  ======================== */
+  .container { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+  .section { padding: 80px 0; }
+  .section-tag {
+    display: inline-block;
+    background: var(--yellow);
+    color: var(--dark);
+    font-family: var(--font-head);
+    font-weight: 700;
+    font-size: 0.85rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 6px 18px;
+    border-radius: 100px;
+    margin-bottom: 14px;
+  }
+  .section-title { color: var(--dark); margin-bottom: 16px; }
+  .section-sub { color: var(--text-lt); max-width: 540px; font-size: 1.05rem; }
+
+  /* ========================
+     NAVBAR
+  ======================== */
+  .navbar {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+    background: rgba(255,255,255,0.9);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-bottom: 2px solid rgba(255,217,61,0.25);
+    padding: 14px 0;
+    transition: box-shadow 0.3s;
+  }
+  .navbar.scrolled { box-shadow: var(--shadow-md); }
+  .nav-inner {
+    display: flex; align-items: center; justify-content: space-between; gap: 24px;
+  }
+  .nav-logo {
+    display: flex; align-items: center; gap: 10px;
+    text-decoration: none;
+  }
+  .nav-logo-icon {
+    width: 44px; height: 44px;
+    background: linear-gradient(135deg, var(--yellow), var(--orange));
+    border-radius: 14px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.4rem;
+    box-shadow: 0 4px 12px rgba(255,107,53,0.35);
+    transform: rotate(-5deg);
+  }
+  .nav-logo-text {
+    font-family: var(--font-head);
+    font-weight: 800;
+    font-size: 1.25rem;
+    color: var(--dark);
+    line-height: 1.1;
+  }
+  .nav-logo-text span { color: var(--orange); }
+  .nav-links {
+    display: flex; align-items: center; gap: 32px; list-style: none;
+  }
+  .nav-links a {
+    text-decoration: none;
+    font-weight: 600;
+    color: var(--text);
+    font-size: 0.95rem;
+    transition: color 0.2s;
+    position: relative;
+  }
+  .nav-links a::after {
+    content: '';
+    position: absolute; bottom: -3px; left: 0; right: 0;
+    height: 2px; background: var(--orange);
+    transform: scaleX(0); transition: transform 0.2s;
+    border-radius: 2px;
+  }
+  .nav-links a:hover { color: var(--orange); }
+  .nav-links a:hover::after { transform: scaleX(1); }
+  .nav-cta {
+    background: linear-gradient(135deg, var(--orange), #FF4500);
+    color: white !important;
+    padding: 10px 22px;
+    border-radius: 100px;
+    font-weight: 700 !important;
+    box-shadow: 0 4px 16px rgba(255,107,53,0.4);
+    transition: transform 0.2s, box-shadow 0.2s !important;
+  }
+  .nav-cta:hover { transform: translateY(-2px) !important; box-shadow: 0 8px 24px rgba(255,107,53,0.5) !important; }
+  .nav-cta::after { display: none !important; }
+  .hamburger {
+    display: none; background: none; border: none; cursor: pointer; padding: 6px;
+    flex-direction: column; gap: 5px;
+  }
+  .hamburger span {
+    display: block; width: 26px; height: 2.5px;
+    background: var(--dark); border-radius: 3px; transition: 0.3s;
+  }
+
+  /* ========================
+     HERO SECTION
+  ======================== */
+  .hero {
+    min-height: 100vh;
+    background: linear-gradient(160deg, #FFFDF5 0%, #FFF8E1 40%, #E8F9F8 100%);
+    display: flex; align-items: center;
+    padding-top: 80px;
+    position: relative;
+    overflow: hidden;
+  }
+  /* Background blobs */
+  .hero::before {
+    content: '';
+    position: absolute; top: -120px; right: -120px;
+    width: 600px; height: 600px;
+    background: radial-gradient(circle, rgba(255,217,61,0.25) 0%, transparent 70%);
+    border-radius: 50%;
+    animation: floatBlob 8s ease-in-out infinite;
+  }
+  .hero::after {
+    content: '';
+    position: absolute; bottom: -80px; left: -100px;
+    width: 500px; height: 500px;
+    background: radial-gradient(circle, rgba(78,205,196,0.2) 0%, transparent 70%);
+    border-radius: 50%;
+    animation: floatBlob 10s ease-in-out infinite reverse;
+  }
+  @keyframes floatBlob {
+    0%, 100% { transform: translate(0, 0) scale(1); }
+    50% { transform: translate(20px, -30px) scale(1.05); }
+  }
+
+  .hero-inner {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 60px; align-items: center;
+    position: relative; z-index: 1;
+  }
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: white;
+    border: 2px solid rgba(255,107,53,0.2);
+    padding: 8px 18px;
+    border-radius: 100px;
+    font-size: 0.88rem;
+    font-weight: 700;
+    color: var(--orange);
+    margin-bottom: 20px;
+    box-shadow: var(--shadow-sm);
+    animation: fadeSlideDown 0.6s ease both;
+  }
+  .hero-badge .dot {
+    width: 8px; height: 8px; background: var(--green);
+    border-radius: 50%; animation: pulse 1.5s infinite;
+  }
+  @keyframes pulse {
+    0%, 100% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.4); opacity: 0.7; }
+  }
+  .hero-title {
+    animation: fadeSlideDown 0.7s 0.1s ease both;
+  }
+  .hero-title .line1 { display: block; color: var(--dark); }
+  .hero-title .line2 {
+    display: block;
+    background: linear-gradient(135deg, var(--orange), var(--yellow));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .hero-sub {
+    margin: 20px 0 36px;
+    font-size: 1.15rem;
+    color: var(--text-lt);
+    max-width: 460px;
+    animation: fadeSlideDown 0.7s 0.2s ease both;
+  }
+  .hero-buttons {
+    display: flex; flex-wrap: wrap; gap: 14px;
+    animation: fadeSlideDown 0.7s 0.3s ease both;
+  }
+  .btn {
+    display: inline-flex; align-items: center; gap: 9px;
+    padding: 14px 28px; border-radius: 100px;
+    font-family: var(--font-head); font-weight: 700; font-size: 1rem;
+    text-decoration: none; cursor: pointer; border: none;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .btn:hover { transform: translateY(-3px); }
+  .btn-whatsapp {
+    background: linear-gradient(135deg, #25D366, #128C7E);
+    color: white;
+    box-shadow: 0 6px 24px rgba(37,211,102,0.45);
+  }
+  .btn-whatsapp:hover { box-shadow: 0 10px 32px rgba(37,211,102,0.55); }
+  .btn-outline {
+    background: white;
+    color: var(--orange);
+    border: 2.5px solid var(--orange);
+    box-shadow: var(--shadow-sm);
+  }
+  .btn-outline:hover { background: var(--orange); color: white; box-shadow: 0 6px 20px rgba(255,107,53,0.35); }
+  .btn-primary {
+    background: linear-gradient(135deg, var(--orange), #FF4500);
+    color: white;
+    box-shadow: 0 6px 24px rgba(255,107,53,0.4);
+  }
+  .btn-primary:hover { box-shadow: 0 10px 32px rgba(255,107,53,0.5); }
+
+  .hero-stats {
+    display: flex; gap: 28px; margin-top: 36px; flex-wrap: wrap;
+    animation: fadeSlideDown 0.7s 0.4s ease both;
+  }
+  .stat-item { text-align: center; }
+  .stat-num {
+    font-family: var(--font-head); font-weight: 800; font-size: 1.8rem;
+    color: var(--dark); line-height: 1;
+  }
+  .stat-label { font-size: 0.82rem; color: var(--text-lt); font-weight: 600; margin-top: 2px; }
+
+  /* 3D Scene */
+  .hero-visual {
+    position: relative;
+    animation: fadeSlideUp 0.9s 0.2s ease both;
+  }
+  .scene-wrapper {
+    position: relative;
+    width: 100%; aspect-ratio: 1 / 1;
+    max-width: 500px; margin: 0 auto;
+  }
+  /* Main circle platform */
+  .scene-base {
+    position: absolute;
+    bottom: 10%; left: 50%; transform: translateX(-50%);
+    width: 80%; height: 40%;
+    background: linear-gradient(180deg, #FFD93D 0%, #FFC300 100%);
+    border-radius: 50%;
+    box-shadow: 0 20px 60px rgba(255,195,0,0.4), inset 0 -8px 20px rgba(0,0,0,0.08);
+    animation: floatBase 4s ease-in-out infinite;
+  }
+  @keyframes floatBase {
+    0%, 100% { transform: translateX(-50%) scaleX(1); }
+    50% { transform: translateX(-50%) scaleX(1.04); }
+  }
+
+  /* Building */
+  .school-building {
+    position: absolute;
+    bottom: 34%; left: 50%; transform: translateX(-50%);
+    width: 62%; animation: floatUp 4s ease-in-out infinite;
+  }
+  @keyframes floatUp {
+    0%, 100% { transform: translateX(-50%) translateY(0); }
+    50% { transform: translateX(-50%) translateY(-14px); }
+  }
+  .building-body {
+    background: linear-gradient(170deg, #FFFFFF 0%, #F0F4FF 100%);
+    border-radius: 24px 24px 12px 12px;
+    height: 160px;
+    position: relative;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.12), inset 0 2px 0 rgba(255,255,255,0.8);
+    border: 3px solid rgba(255,255,255,0.9);
+    overflow: hidden;
+  }
+  .building-body::before {
+    content: '';
+    position: absolute; top: 0; left: 0; right: 0; height: 4px;
+    background: linear-gradient(90deg, var(--orange), var(--yellow), var(--sky), var(--pink));
+  }
+  .building-roof {
+    background: linear-gradient(170deg, var(--orange) 0%, #FF4500 100%);
+    height: 50px; clip-path: polygon(0% 100%, 50% 0%, 100% 100%);
+    margin-bottom: -2px;
+    filter: drop-shadow(0 -4px 10px rgba(255,107,53,0.4));
+  }
+  .windows {
+    display: grid; grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px; padding: 20px 20px 10px;
+  }
+  .window {
+    background: linear-gradient(135deg, #A8EDEA, #4ECDC4);
+    border-radius: 10px 10px 0 0;
+    height: 40px;
+    box-shadow: inset 0 2px 6px rgba(0,0,0,0.1);
+    position: relative; overflow: hidden;
+  }
+  .window::after {
+    content: ''; position: absolute;
+    top: 4px; left: 50%; transform: translateX(-50%);
+    width: 1px; height: 80%; background: rgba(255,255,255,0.5);
+  }
+  .door {
+    width: 32px; height: 50px;
+    background: linear-gradient(170deg, var(--yellow), #FFC300);
+    border-radius: 50% 50% 0 0 / 30% 30% 0 0;
+    margin: 0 auto;
+    box-shadow: inset 0 -4px 8px rgba(0,0,0,0.1);
+  }
+  .door-row { display: flex; justify-content: center; }
+
+  /* Floating objects */
+  .float-obj {
+    position: absolute;
+    animation: floatObj 5s ease-in-out infinite;
+  }
+  .float-obj:nth-child(2) { animation-duration: 6s; animation-delay: -1s; }
+  .float-obj:nth-child(3) { animation-duration: 4.5s; animation-delay: -2s; }
+  .float-obj:nth-child(4) { animation-duration: 7s; animation-delay: -0.5s; }
+  @keyframes floatObj {
+    0%, 100% { transform: translateY(0) rotate(0deg); }
+    50% { transform: translateY(-12px) rotate(8deg); }
+  }
+
+  .star { width: 36px; height: 36px; }
+  .cloud-obj {
+    background: white;
+    border-radius: 50px;
+    padding: 10px 20px;
+    font-size: 1.5rem;
+    box-shadow: var(--shadow-md);
+  }
+
+  .obj-1 { top: 8%; left: 5%; }
+  .obj-2 { top: 15%; right: 5%; }
+  .obj-3 { bottom: 40%; left: 2%; }
+  .obj-4 { bottom: 28%; right: 4%; }
+
+  /* Kids characters (CSS art) */
+  .kid-group {
+    position: absolute;
+    bottom: 30%; left: 50%; transform: translateX(-50%);
+    display: flex; gap: 12px; align-items: flex-end;
+    z-index: 2;
+    animation: floatUp 4s ease-in-out infinite;
+  }
+  .kid { display: flex; flex-direction: column; align-items: center; }
+  .kid-head {
+    width: 28px; height: 28px; border-radius: 50%;
+    margin-bottom: 2px;
+    box-shadow: var(--shadow-sm);
+  }
+  .kid-body {
+    width: 22px; height: 32px; border-radius: 8px 8px 4px 4px;
+    box-shadow: var(--shadow-sm);
+  }
+  .kid-1 .kid-head { background: #FDBCB4; }
+  .kid-1 .kid-body { background: linear-gradient(170deg, var(--sky), #2DD4BF); }
+  .kid-2 .kid-head { background: #DEB887; }
+  .kid-2 .kid-body { background: linear-gradient(170deg, var(--pink), #FF4797); }
+  .kid-3 .kid-head { background: #C68642; }
+  .kid-3 .kid-body { background: linear-gradient(170deg, var(--green), #4CAF50); }
+
+  /* Leaves / deco */
+  .tree {
+    position: absolute; bottom: 28%;
+    animation: floatUp 5s 0.5s ease-in-out infinite;
+  }
+  .tree-l { left: 4%; }
+  .tree-r { right: 4%; }
+  .tree-trunk { width: 10px; height: 28px; background: #A0522D; border-radius: 4px; margin: 0 auto; }
+  .tree-top { width: 44px; height: 56px; background: linear-gradient(170deg, #6BCB77, #4CAF50); border-radius: 50% 50% 30% 30%; margin: 0 auto; box-shadow: var(--shadow-sm); }
+
+  /* Stars SVG */
+  .star-svg { filter: drop-shadow(0 4px 8px rgba(255,195,0,0.5)); }
+
+  /* Floating cards */
+  .info-card {
+    position: absolute;
+    background: white;
+    border-radius: var(--radius-md);
+    padding: 10px 16px;
+    box-shadow: var(--shadow-md);
+    display: flex; align-items: center; gap: 8px;
+    font-size: 0.82rem; font-weight: 700;
+    color: var(--dark);
+    animation: floatCard 5s ease-in-out infinite;
+    border: 2px solid rgba(255,217,61,0.3);
+  }
+  @keyframes floatCard {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+  }
+  .info-card-1 { top: 12%; right: -4%; animation-delay: 0s; }
+  .info-card-2 { bottom: 18%; left: -6%; animation-delay: -2s; }
+  .info-card .card-icon { font-size: 1.2rem; }
+
+  @keyframes fadeSlideDown {
+    from { opacity: 0; transform: translateY(-24px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes fadeSlideUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* ========================
+     ABOUT
+  ======================== */
+  #about { background: white; }
+  .about-grid {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 64px; align-items: center;
+  }
+  .about-visual {
+    position: relative;
+  }
+  .about-img-wrap {
+    border-radius: var(--radius-xl);
+    overflow: hidden;
+    background: linear-gradient(135deg, #FFD93D22, #4ECDC422);
+    border: 3px solid rgba(255,217,61,0.3);
+    aspect-ratio: 4/3;
+    display: flex; align-items: center; justify-content: center;
+    box-shadow: var(--shadow-lg);
+    position: relative;
+  }
+  .about-svg-scene {
+    width: 90%; height: 90%;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    gap: 12px;
+  }
+  .about-circle {
+    width: 160px; height: 160px;
+    background: linear-gradient(135deg, var(--yellow), var(--orange));
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 5rem;
+    box-shadow: 0 20px 50px rgba(255,195,0,0.4), inset 0 -8px 20px rgba(0,0,0,0.1);
+    animation: spin3d 8s linear infinite;
+  }
+  @keyframes spin3d {
+    0% { box-shadow: 0 20px 50px rgba(255,195,0,0.4), inset 0 -8px 20px rgba(0,0,0,0.1); }
+    50% { box-shadow: 0 30px 70px rgba(78,205,196,0.4), inset 0 -12px 30px rgba(0,0,0,0.1); }
+    100% { box-shadow: 0 20px 50px rgba(255,195,0,0.4), inset 0 -8px 20px rgba(0,0,0,0.1); }
+  }
+  .about-pills {
+    display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; padding: 0 20px;
+  }
+  .pill {
+    background: white;
+    border-radius: 100px;
+    padding: 8px 18px;
+    font-weight: 700; font-size: 0.85rem;
+    color: var(--dark);
+    box-shadow: var(--shadow-sm);
+    border: 2px solid rgba(0,0,0,0.06);
+    display: flex; align-items: center; gap: 6px;
+  }
+  .about-badge {
+    position: absolute; bottom: -20px; right: -20px;
+    background: linear-gradient(135deg, var(--orange), #FF4500);
+    color: white; padding: 16px 20px; border-radius: var(--radius-lg);
+    text-align: center; font-family: var(--font-head); font-weight: 800;
+    box-shadow: var(--shadow-md);
+    min-width: 110px;
+  }
+  .about-badge-num { font-size: 2rem; display: block; line-height: 1; }
+  .about-badge-txt { font-size: 0.78rem; opacity: 0.9; }
+  .about-features {
+    margin-top: 32px; display: flex; flex-direction: column; gap: 16px;
+  }
+  .feat-row {
+    display: flex; align-items: flex-start; gap: 14px;
+    padding: 16px 20px;
+    background: var(--off-white);
+    border-radius: var(--radius-md);
+    border: 2px solid transparent;
+    transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s;
+    cursor: default;
+  }
+  .feat-row:hover {
+    border-color: var(--yellow);
+    transform: translateX(6px);
+    box-shadow: var(--shadow-sm);
+  }
+  .feat-icon {
+    width: 44px; height: 44px; min-width: 44px;
+    border-radius: var(--radius-md);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.3rem;
+    box-shadow: var(--shadow-sm);
+  }
+  .feat-icon.y { background: linear-gradient(135deg, #FFD93D, #FFC300); }
+  .feat-icon.b { background: linear-gradient(135deg, #A8EDEA, #4ECDC4); }
+  .feat-icon.o { background: linear-gradient(135deg, #FFB347, var(--orange)); }
+  .feat-title { font-weight: 700; font-size: 0.95rem; color: var(--dark); margin-bottom: 2px; }
+  .feat-desc { font-size: 0.88rem; color: var(--text-lt); }
+
+  /* ========================
+     PROGRAMS
+  ======================== */
+  #programs {
+    background: linear-gradient(160deg, #FFFDF5, #E8F9F8);
+  }
+  .programs-header { text-align: center; margin-bottom: 56px; }
+  .programs-header .section-sub { margin: 0 auto; }
+  .programs-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+  }
+  .program-card {
+    background: white;
+    border-radius: var(--radius-xl);
+    padding: 36px 28px;
+    box-shadow: var(--shadow-md);
+    border: 3px solid transparent;
+    transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+    position: relative; overflow: hidden;
+    cursor: default;
+  }
+  .program-card::before {
+    content: '';
+    position: absolute; top: 0; left: 0; right: 0; height: 5px;
+  }
+  .program-card.pc-1::before { background: linear-gradient(90deg, var(--yellow), var(--orange)); }
+  .program-card.pc-2::before { background: linear-gradient(90deg, var(--sky), var(--blue)); }
+  .program-card.pc-3::before { background: linear-gradient(90deg, var(--pink), #FF4797); }
+  .program-card.pc-4::before { background: linear-gradient(90deg, var(--green), #2E9E42); }
+  .program-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 30px 70px rgba(0,0,0,0.15);
+  }
+  .program-card.pc-1:hover { border-color: var(--yellow); }
+  .program-card.pc-2:hover { border-color: var(--sky); }
+  .program-card.pc-3:hover { border-color: var(--pink); }
+  .program-card.pc-4:hover { border-color: var(--green); }
+  .prog-icon-wrap {
+    width: 72px; height: 72px;
+    border-radius: 20px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 2rem;
+    margin-bottom: 22px;
+    box-shadow: var(--shadow-sm);
+  }
+  .pc-1 .prog-icon-wrap { background: linear-gradient(135deg, #FFF3B0, #FFD93D); }
+  .pc-2 .prog-icon-wrap { background: linear-gradient(135deg, #DDFCFC, #4ECDC4); }
+  .pc-3 .prog-icon-wrap { background: linear-gradient(135deg, #FFE0F0, #FF6EB4); }
+  .pc-4 .prog-icon-wrap { background: linear-gradient(135deg, #DFFCE4, #6BCB77); }
+  .prog-age {
+    display: inline-block;
+    padding: 4px 12px; border-radius: 100px;
+    font-size: 0.78rem; font-weight: 700;
+    margin-bottom: 10px;
+  }
+  .pc-1 .prog-age { background: #FFF3B0; color: #B07D00; }
+  .pc-2 .prog-age { background: #DDFCFC; color: #0A7A7A; }
+  .pc-3 .prog-age { background: #FFE0F0; color: #B01060; }
+  .pc-4 .prog-age { background: #DFFCE4; color: #1A6E28; }
+  .prog-title { color: var(--dark); margin-bottom: 10px; }
+  .prog-desc { color: var(--text-lt); font-size: 0.93rem; margin-bottom: 20px; line-height: 1.6; }
+  .prog-features { list-style: none; display: flex; flex-direction: column; gap: 7px; }
+  .prog-features li {
+    display: flex; align-items: center; gap: 8px;
+    font-size: 0.88rem; font-weight: 600; color: var(--text);
+  }
+  .prog-features li::before {
+    content: '✓';
+    width: 20px; height: 20px; min-width: 20px;
+    background: var(--green); color: white;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 0.7rem; font-weight: 800;
+  }
+
+  /* ========================
+     WHY US
+  ======================== */
+  #why {
+    background: linear-gradient(160deg, var(--dark) 0%, #2D1B69 100%);
+    position: relative; overflow: hidden;
+  }
+  #why::before {
+    content: '';
+    position: absolute; top: -200px; right: -200px;
+    width: 600px; height: 600px;
+    background: radial-gradient(circle, rgba(255,217,61,0.08) 0%, transparent 65%);
+    border-radius: 50%;
+  }
+  #why::after {
+    content: '';
+    position: absolute; bottom: -150px; left: -100px;
+    width: 400px; height: 400px;
+    background: radial-gradient(circle, rgba(78,205,196,0.08) 0%, transparent 65%);
+    border-radius: 50%;
+  }
+  .why-header { text-align: center; margin-bottom: 60px; }
+  .why-header .section-tag { background: rgba(255,217,61,0.15); color: var(--yellow); }
+  .why-header .section-title { color: white; }
+  .why-header .section-sub { color: rgba(255,255,255,0.6); margin: 0 auto; }
+  .why-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    gap: 24px; position: relative; z-index: 1;
+  }
+  .why-card {
+    background: rgba(255,255,255,0.05);
+    border: 1.5px solid rgba(255,255,255,0.1);
+    border-radius: var(--radius-xl);
+    padding: 32px 24px;
+    text-align: center;
+    transition: background 0.3s, transform 0.3s, border-color 0.3s;
+    cursor: default;
+    backdrop-filter: blur(10px);
+  }
+  .why-card:hover {
+    background: rgba(255,255,255,0.1);
+    transform: translateY(-8px);
+    border-color: rgba(255,217,61,0.4);
+  }
+  .why-icon {
+    width: 70px; height: 70px;
+    border-radius: 20px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.8rem;
+    margin: 0 auto 20px;
+  }
+  .wi-1 { background: linear-gradient(135deg, #FFD93D33, #FFD93D55); border: 1.5px solid #FFD93D66; }
+  .wi-2 { background: linear-gradient(135deg, #4ECDC433, #4ECDC455); border: 1.5px solid #4ECDC466; }
+  .wi-3 { background: linear-gradient(135deg, #FF6EB433, #FF6EB455); border: 1.5px solid #FF6EB466; }
+  .wi-4 { background: linear-gradient(135deg, #6BCB7733, #6BCB7755); border: 1.5px solid #6BCB7766; }
+  .wi-5 { background: linear-gradient(135deg, #FF6B3533, #FF6B3555); border: 1.5px solid #FF6B3566; }
+  .wi-6 { background: linear-gradient(135deg, #2D87F033, #2D87F055); border: 1.5px solid #2D87F066; }
+  .wi-7 { background: linear-gradient(135deg, #A855F733, #A855F755); border: 1.5px solid #A855F766; }
+  .wi-8 { background: linear-gradient(135deg, #EC489933, #EC489955); border: 1.5px solid #EC489966; }
+  .why-card h4 { color: white; margin-bottom: 8px; font-size: 1rem; }
+  .why-card p { color: rgba(255,255,255,0.55); font-size: 0.87rem; line-height: 1.5; }
+
+  /* ========================
+     GALLERY
+  ======================== */
+  #gallery { background: white; }
+  .gallery-header { text-align: center; margin-bottom: 48px; }
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: auto auto auto;
+    gap: 16px;
+  }
+  .g-cell {
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    position: relative;
+    cursor: pointer;
+    background: var(--off-white);
+  }
+  .g-cell::after {
+    content: attr(data-label);
+    position: absolute; bottom: 0; left: 0; right: 0;
+    padding: 16px; background: linear-gradient(0deg, rgba(0,0,0,0.65), transparent);
+    color: white; font-weight: 700; font-size: 0.9rem;
+    transform: translateY(100%);
+    transition: transform 0.3s;
+  }
+  .g-cell:hover::after { transform: translateY(0); }
+  .g-cell-inner {
+    width: 100%; height: 100%; min-height: 180px;
+    display: flex; align-items: center; justify-content: center;
+    flex-direction: column; gap: 10px;
+    transition: transform 0.4s;
+    padding: 20px;
+  }
+  .g-cell:hover .g-cell-inner { transform: scale(1.04); }
+  .g-large { grid-column: span 2; }
+  .g-tall { grid-row: span 2; }
+  .g1 { background: linear-gradient(135deg, #FFE4B5, #FFD93D); }
+  .g2 { background: linear-gradient(135deg, #B2FEFA, #4ECDC4); }
+  .g3 { background: linear-gradient(135deg, #FFB3D9, #FF6EB4); }
+  .g4 { background: linear-gradient(135deg, #C8F7C5, #6BCB77); }
+  .g5 { background: linear-gradient(135deg, #FFC3A0, #FF6B35); }
+  .g6 { background: linear-gradient(135deg, #BDD9F7, #2D87F0); }
+  .g7 { background: linear-gradient(135deg, #E8CCFF, #A855F7); }
+  .g-emoji { font-size: 3.5rem; filter: drop-shadow(0 4px 8px rgba(0,0,0,0.15)); }
+  .g-lbl { font-family: var(--font-head); font-weight: 700; color: var(--dark); font-size: 0.95rem; text-align: center; }
+
+  /* ========================
+     TESTIMONIALS
+  ======================== */
+  #testimonials {
+    background: linear-gradient(160deg, #FFFDF5, #FFF3D0);
+    position: relative;
+  }
+  .testi-header { text-align: center; margin-bottom: 56px; }
+  .testi-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+  }
+  .testi-card {
+    background: white;
+    border-radius: var(--radius-xl);
+    padding: 36px 28px;
+    box-shadow: var(--shadow-md);
+    border: 2px solid rgba(255,217,61,0.2);
+    transition: transform 0.3s, box-shadow 0.3s;
+    position: relative;
+  }
+  .testi-card::before {
+    content: '"';
+    position: absolute; top: 20px; right: 28px;
+    font-family: var(--font-head); font-size: 6rem;
+    color: rgba(255,217,61,0.25); line-height: 1;
+  }
+  .testi-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 24px 60px rgba(0,0,0,0.12);
+  }
+  .stars-row { display: flex; gap: 4px; margin-bottom: 16px; }
+  .star-icon { font-size: 1rem; }
+  .testi-text {
+    font-size: 0.97rem; color: var(--text); line-height: 1.7;
+    margin-bottom: 24px; font-style: italic;
+  }
+  .testi-author { display: flex; align-items: center; gap: 14px; }
+  .testi-avatar {
+    width: 48px; height: 48px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.5rem;
+    box-shadow: var(--shadow-sm);
+  }
+  .av1 { background: linear-gradient(135deg, #FFD93D, var(--orange)); }
+  .av2 { background: linear-gradient(135deg, var(--sky), var(--blue)); }
+  .av3 { background: linear-gradient(135deg, var(--pink), #FF4797); }
+  .testi-name { font-weight: 700; color: var(--dark); font-size: 0.97rem; }
+  .testi-role { font-size: 0.82rem; color: var(--text-lt); }
+
+  /* ========================
+     CONTACT
+  ======================== */
+  #contact { background: white; }
+  .contact-grid {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 60px; align-items: start;
+  }
+  .contact-info h2 { color: var(--dark); margin-bottom: 16px; }
+  .contact-info p { color: var(--text-lt); margin-bottom: 32px; max-width: 440px; }
+  .contact-item {
+    display: flex; align-items: flex-start; gap: 16px;
+    padding: 18px 20px;
+    background: var(--off-white);
+    border-radius: var(--radius-md);
+    margin-bottom: 16px;
+    border: 2px solid transparent;
+    transition: border-color 0.2s;
+  }
+  .contact-item:hover { border-color: var(--yellow); }
+  .ci-icon {
+    width: 44px; height: 44px; min-width: 44px;
+    border-radius: var(--radius-md);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.2rem;
+  }
+  .ci-1 { background: linear-gradient(135deg, #DDFCFC, #4ECDC4); }
+  .ci-2 { background: linear-gradient(135deg, #C8F7C5, #6BCB77); }
+  .ci-3 { background: linear-gradient(135deg, #FFE4B5, #FFD93D); }
+  .ci-4 { background: linear-gradient(135deg, #FFDEE9, #FF6EB4); }
+  .ci-title { font-weight: 700; font-size: 0.88rem; color: var(--text-lt); margin-bottom: 3px; }
+  .ci-value { font-weight: 700; color: var(--dark); font-size: 1rem; text-decoration: none; }
+  .ci-value:hover { color: var(--orange); }
+
+  /* Map placeholder */
+  .map-placeholder {
+    margin-top: 24px;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    border: 3px solid rgba(255,217,61,0.3);
+    box-shadow: var(--shadow-sm);
+    background: linear-gradient(135deg, #E8F9F8, #DDFCFC);
+    height: 160px;
+    display: flex; align-items: center; justify-content: center;
+    flex-direction: column; gap: 8px;
+    cursor: pointer;
+    transition: border-color 0.2s;
+  }
+  .map-placeholder:hover { border-color: var(--sky); }
+  .map-placeholder .map-icon { font-size: 2.5rem; }
+  .map-placeholder p { color: var(--text-lt); font-size: 0.9rem; font-weight: 600; }
+
+  /* Form */
+  .contact-form-wrap {
+    background: linear-gradient(160deg, #FFFDF5, white);
+    border-radius: var(--radius-xl);
+    padding: 40px 36px;
+    box-shadow: var(--shadow-lg);
+    border: 2px solid rgba(255,217,61,0.2);
+  }
+  .form-title {
+    font-family: var(--font-head); font-weight: 800;
+    font-size: 1.6rem; color: var(--dark); margin-bottom: 6px;
+  }
+  .form-sub { color: var(--text-lt); font-size: 0.92rem; margin-bottom: 28px; }
+  .form-field { margin-bottom: 18px; }
+  .form-field label {
+    display: block; font-weight: 700; font-size: 0.88rem;
+    color: var(--dark); margin-bottom: 6px;
+  }
+  .form-field input,
+  .form-field select,
+  .form-field textarea {
+    width: 100%;
+    padding: 13px 18px;
+    border: 2px solid #E8E8F0;
+    border-radius: var(--radius-md);
+    font-family: var(--font-body); font-size: 0.95rem; color: var(--dark);
+    background: white;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    outline: none; resize: none;
+  }
+  .form-field input:focus,
+  .form-field select:focus,
+  .form-field textarea:focus {
+    border-color: var(--orange);
+    box-shadow: 0 0 0 4px rgba(255,107,53,0.12);
+  }
+  .form-field textarea { height: 100px; }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .form-submit {
+    width: 100%; padding: 15px;
+    background: linear-gradient(135deg, var(--orange), #FF4500);
+    color: white; border: none; border-radius: 100px;
+    font-family: var(--font-head); font-weight: 700; font-size: 1.05rem;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 6px 24px rgba(255,107,53,0.4);
+  }
+  .form-submit:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 32px rgba(255,107,53,0.5);
+  }
+  .form-note { text-align: center; font-size: 0.82rem; color: var(--text-lt); margin-top: 12px; }
+
+  /* ========================
+     FOOTER
+  ======================== */
+  footer {
+    background: var(--dark);
+    color: rgba(255,255,255,0.7);
+    padding: 60px 0 30px;
+  }
+  .footer-grid {
+    display: grid; grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 48px; margin-bottom: 48px;
+  }
+  .footer-brand .nav-logo { margin-bottom: 14px; }
+  .footer-brand .nav-logo-text { color: white; }
+  .footer-brand p { font-size: 0.9rem; line-height: 1.7; margin-bottom: 20px; }
+  .footer-social { display: flex; gap: 10px; }
+  .soc-btn {
+    width: 38px; height: 38px; border-radius: 10px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1rem; text-decoration: none;
+    transition: transform 0.2s;
+    cursor: pointer;
+  }
+  .soc-btn:hover { transform: translateY(-3px); }
+  .soc-1 { background: linear-gradient(135deg, #25D366, #128C7E); }
+  .soc-2 { background: linear-gradient(135deg, #E1306C, #833AB4); }
+  .soc-3 { background: linear-gradient(135deg, #1877F2, #0D65D9); }
+  .footer-col h4 {
+    font-family: var(--font-head); color: white; font-size: 1rem; margin-bottom: 16px;
+  }
+  .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+  .footer-col ul li a {
+    color: rgba(255,255,255,0.6); text-decoration: none; font-size: 0.9rem;
+    transition: color 0.2s;
+  }
+  .footer-col ul li a:hover { color: var(--yellow); }
+  .footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.1);
+    padding-top: 24px;
+    display: flex; justify-content: space-between; align-items: center;
+    flex-wrap: wrap; gap: 12px;
+    font-size: 0.85rem;
+  }
+  .footer-bottom a { color: var(--yellow); text-decoration: none; }
+
+  /* ========================
+     STICKY BUTTONS
+  ======================== */
+  .sticky-wa {
+    position: fixed; bottom: 28px; right: 28px; z-index: 999;
+    display: flex; flex-direction: column; align-items: flex-end; gap: 12px;
+  }
+  .wa-btn {
+    width: 60px; height: 60px;
+    background: linear-gradient(135deg, #25D366, #128C7E);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 6px 28px rgba(37,211,102,0.55);
+    cursor: pointer; text-decoration: none;
+    transition: transform 0.2s, box-shadow 0.2s;
+    animation: waPulse 2.5s infinite;
+  }
+  .wa-btn:hover { transform: scale(1.12); box-shadow: 0 10px 40px rgba(37,211,102,0.7); }
+  @keyframes waPulse {
+    0%, 100% { box-shadow: 0 6px 28px rgba(37,211,102,0.55); }
+    50% { box-shadow: 0 6px 40px rgba(37,211,102,0.8), 0 0 0 10px rgba(37,211,102,0.12); }
+  }
+  .wa-btn svg { width: 30px; height: 30px; fill: white; }
+  .call-btn {
+    width: 50px; height: 50px;
+    background: linear-gradient(135deg, var(--orange), #FF4500);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.3rem;
+    box-shadow: 0 4px 20px rgba(255,107,53,0.5);
+    cursor: pointer; text-decoration: none;
+    transition: transform 0.2s;
+  }
+  .call-btn:hover { transform: scale(1.1); }
+
+  /* ========================
+     SCROLL ANIMATIONS
+  ======================== */
+  .reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+  .reveal.visible {
+    opacity: 1; transform: translateY(0);
+  }
+  .reveal-delay-1 { transition-delay: 0.1s; }
+  .reveal-delay-2 { transition-delay: 0.2s; }
+  .reveal-delay-3 { transition-delay: 0.3s; }
+  .reveal-delay-4 { transition-delay: 0.4s; }
+
+  /* ========================
+     MOBILE NAV
+  ======================== */
+  .nav-mobile { display: none; }
+
+  /* ========================
+     RESPONSIVE
+  ======================== */
+  @media (max-width: 1024px) {
+    .why-grid { grid-template-columns: repeat(2, 1fr); }
+    .footer-grid { grid-template-columns: 1fr 1fr; gap: 32px; }
+    .programs-grid { grid-template-columns: repeat(2, 1fr); }
+    .testi-grid { grid-template-columns: repeat(2, 1fr); }
+    .testi-grid .testi-card:last-child { grid-column: span 2; max-width: 480px; margin: 0 auto; }
+  }
+
+  @media (max-width: 768px) {
+    .hamburger { display: flex; }
+    .nav-links { display: none; }
+    .hero-inner { grid-template-columns: 1fr; text-align: center; }
+    .hero-sub { margin: 20px auto 32px; }
+    .hero-buttons { justify-content: center; }
+    .hero-stats { justify-content: center; }
+    .hero-visual { order: -1; }
+    .info-card-1 { right: 0; }
+    .info-card-2 { left: 0; }
+    .about-grid { grid-template-columns: 1fr; }
+    .about-badge { bottom: -16px; right: 16px; }
+    .programs-grid { grid-template-columns: 1fr; }
+    .why-grid { grid-template-columns: repeat(2, 1fr); }
+    .testi-grid { grid-template-columns: 1fr; }
+    .testi-grid .testi-card:last-child { grid-column: span 1; }
+    .contact-grid { grid-template-columns: 1fr; }
+    .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+    .g-large { grid-column: span 2; }
+    .g-tall { grid-row: span 1; }
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+    .form-row { grid-template-columns: 1fr; }
+    .footer-bottom { flex-direction: column; text-align: center; }
+  }
+
+  @media (max-width: 480px) {
+    .section { padding: 60px 0; }
+    .why-grid { grid-template-columns: 1fr; }
+    .gallery-grid { grid-template-columns: 1fr; }
+    .g-large { grid-column: span 1; }
+    .footer-grid { grid-template-columns: 1fr; }
+    .hero-stats { gap: 20px; }
+    .contact-form-wrap { padding: 28px 20px; }
+  }
+
+  /* Admission Banner */
+  .admission-banner {
+    background: linear-gradient(90deg, var(--orange), var(--yellow), var(--orange));
+    background-size: 200% 100%;
+    animation: shimmer 3s infinite linear;
+    color: var(--dark);
+    text-align: center;
+    padding: 11px 24px;
+    font-family: var(--font-head);
+    font-weight: 700;
+    font-size: 0.9rem;
+    letter-spacing: 0.03em;
+  }
+  @keyframes shimmer {
+    0% { background-position: 0% 50%; }
+    100% { background-position: 200% 50%; }
+  }
+  .admission-banner a {
+    color: var(--dark);
+    text-decoration: underline;
+    font-weight: 800;
+  }
+</style>
+</head>
+<body>
+
+<!-- Admission Banner -->
+<div class="admission-banner">
+  🎉 Admissions Open for 2025–26! Limited Seats Available — <a href="#contact">Enquire Now →</a>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">
+        <div class="nav-logo-icon">🌸</div>
+        <div class="nav-logo-text">Little <span>Blooms</span><br><small style="font-size:0.65rem;font-weight:600;color:var(--text-lt);">Preschool & Daycare</small></div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#programs">Programs</a></li>
+        <li><a href="#why">Why Us</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#contact" class="nav-cta">Enroll Now</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Nav -->
+<div class="nav-mobile" id="mobileNav" style="display:none; position:fixed; top:80px; left:0; right:0; background:white; z-index:999; box-shadow:var(--shadow-lg); padding:20px 24px; border-radius:0 0 20px 20px;">
+  <ul style="list-style:none;display:flex;flex-direction:column;gap:16px;">
+    <li><a href="#about" style="color:var(--text);font-weight:700;text-decoration:none;font-size:1rem;" onclick="closeMobileNav()">About</a></li>
+    <li><a href="#programs" style="color:var(--text);font-weight:700;text-decoration:none;font-size:1rem;" onclick="closeMobileNav()">Programs</a></li>
+    <li><a href="#why" style="color:var(--text);font-weight:700;text-decoration:none;font-size:1rem;" onclick="closeMobileNav()">Why Us</a></li>
+    <li><a href="#gallery" style="color:var(--text);font-weight:700;text-decoration:none;font-size:1rem;" onclick="closeMobileNav()">Gallery</a></li>
+    <li><a href="#testimonials" style="color:var(--text);font-weight:700;text-decoration:none;font-size:1rem;" onclick="closeMobileNav()">Reviews</a></li>
+    <li><a href="#contact" class="btn btn-primary" style="display:inline-block;text-align:center;" onclick="closeMobileNav()">Enroll Now</a></li>
+  </ul>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="container">
+    <div class="hero-inner">
+      <!-- Content -->
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="dot"></span>
+          Admissions Open 2025–26
+        </div>
+        <h1 class="hero-title">
+          <span class="line1">Where Every Child</span>
+          <span class="line2">Blooms & Thrives</span>
+        </h1>
+        <p class="hero-sub">
+          A safe, loving, and joyful learning space for children aged 1–10. 
+          We nurture curiosity, creativity, and confidence — right from day one.
+        </p>
+        <div class="hero-buttons">
+          <a href="https://wa.me/919876543210?text=Hi%2C%20I%27m%20interested%20in%20admissions%20at%20Little%20Blooms%20Preschool." class="btn btn-whatsapp" target="_blank">
+            <svg width="22" height="22" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            Chat on WhatsApp
+          </a>
+          <a href="tel:+919876543210" class="btn btn-outline">
+            📞 Call Now
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <div class="stat-num">500+</div>
+            <div class="stat-label">Happy Kids</div>
+          </div>
+          <div class="stat-item" style="border-left:2px solid #E8E8F0;padding-left:28px;">
+            <div class="stat-num">8+</div>
+            <div class="stat-label">Years of Trust</div>
+          </div>
+          <div class="stat-item" style="border-left:2px solid #E8E8F0;padding-left:28px;">
+            <div class="stat-num">15+</div>
+            <div class="stat-label">Expert Staff</div>
+          </div>
+          <div class="stat-item" style="border-left:2px solid #E8E8F0;padding-left:28px;">
+            <div class="stat-num">4.9⭐</div>
+            <div class="stat-label">Parent Rating</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3D Visual -->
+      <div class="hero-visual">
+        <div class="scene-wrapper">
+          <!-- Floating info cards -->
+          <div class="info-card info-card-1">
+            <span class="card-icon">📹</span>
+            <div><div style="font-size:0.78rem;color:var(--text-lt);">Safety</div>Live CCTV</div>
+          </div>
+          <div class="info-card info-card-2">
+            <span class="card-icon">🍱</span>
+            <div><div style="font-size:0.78rem;color:var(--text-lt);">Nutrition</div>Fresh Meals</div>
+          </div>
+
+          <!-- Trees -->
+          <div class="tree tree-l">
+            <div class="tree-top"></div>
+            <div class="tree-trunk"></div>
+          </div>
+          <div class="tree tree-r">
+            <div class="tree-top"></div>
+            <div class="tree-trunk"></div>
+          </div>
+
+          <!-- School Building -->
+          <div class="school-building">
+            <div class="building-roof"></div>
+            <div class="building-body">
+              <div class="windows">
+                <div class="window"></div>
+                <div class="window" style="background:linear-gradient(135deg,#FFE4B5,#FFD93D);"></div>
+                <div class="window"></div>
+              </div>
+              <div class="door-row"><div class="door"></div></div>
+            </div>
+          </div>
+
+          <!-- Kids -->
+          <div class="kid-group">
+            <div class="kid kid-1"><div class="kid-head"></div><div class="kid-body"></div></div>
+            <div class="kid kid-2"><div class="kid-head"></div><div class="kid-body"></div></div>
+            <div class="kid kid-3"><div class="kid-head"></div><div class="kid-body"></div></div>
+          </div>
+
+          <!-- Ground -->
+          <div class="scene-base"></div>
+
+          <!-- Floating objects -->
+          <div class="float-obj obj-1">
+            <svg class="star star-svg" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M18 3L21.5 13.5H33L23.5 20L27 30.5L18 24L9 30.5L12.5 20L3 13.5H14.5L18 3Z" fill="#FFD93D" stroke="#FFC300" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <div class="float-obj obj-2">
+            <div class="cloud-obj">🎈</div>
+          </div>
+          <div class="float-obj obj-3">
+            <div class="cloud-obj">🌈</div>
+          </div>
+          <div class="float-obj obj-4">
+            <svg class="star star-svg" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M18 3L21.5 13.5H33L23.5 20L27 30.5L18 24L9 30.5L12.5 20L3 13.5H14.5L18 3Z" fill="#FF6EB4" stroke="#FF4797" stroke-width="1.5"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-visual reveal">
+        <div class="about-img-wrap">
+          <div class="about-svg-scene">
+            <div class="about-circle">🏫</div>
+            <div class="about-pills">
+              <div class="pill">🌱 Child-led Learning</div>
+              <div class="pill">💛 Emotional Safety</div>
+              <div class="pill">🎨 Creative Play</div>
+              <div class="pill">🤝 Community</div>
+            </div>
+          </div>
+        </div>
+        <div class="about-badge">
+          <span class="about-badge-num">8+</span>
+          <span class="about-badge-txt">Years of<br>Excellence</span>
+        </div>
+      </div>
+
+      <div class="about-text reveal reveal-delay-2">
+        <div class="section-tag">About Us</div>
+        <h2 class="section-title">A Place Where Learning<br>Feels Like Play</h2>
+        <p class="section-sub" style="margin-bottom:28px;">
+          At Little Blooms, we believe that the first years of a child's life are the most important. 
+          Our nurturing educators create a safe, stimulating environment where children explore, 
+          discover, and grow at their own pace.
+        </p>
+        <p style="color:var(--text-lt);margin-bottom:32px;">
+          Founded in 2017 in Pune, we have proudly served over 500 families with our child-centered approach 
+          to early education. Every classroom is designed to spark curiosity and build lifelong confidence.
+        </p>
+        <div class="about-features">
+          <div class="feat-row">
+            <div class="feat-icon y">🛡️</div>
+            <div>
+              <div class="feat-title">Safe & Secure Campus</div>
+              <div class="feat-desc">24/7 CCTV surveillance, gated entry, trained safety staff, and sanitized classrooms every day.</div>
+            </div>
+          </div>
+          <div class="feat-row">
+            <div class="feat-icon b">👩‍🏫</div>
+            <div>
+              <div class="feat-title">Qualified & Caring Teachers</div>
+              <div class="feat-desc">All educators are B.Ed / Early Childhood trained with regular development workshops.</div>
+            </div>
+          </div>
+          <div class="feat-row">
+            <div class="feat-icon o">🍎</div>
+            <div>
+              <div class="feat-title">Nutritious Homestyle Meals</div>
+              <div class="feat-desc">Fresh, balanced, vegetarian-friendly meals prepared daily in our hygienic in-house kitchen.</div>
+            </div>
+          </div>
+        </div>
+        <a href="#contact" class="btn btn-primary" style="margin-top:32px;display:inline-flex;">Book a Free Visit →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROGRAMS -->
+<section class="section" id="programs">
+  <div class="container">
+    <div class="programs-header reveal">
+      <div class="section-tag">Our Programs</div>
+      <h2 class="section-title">Designed for Every Stage<br>of Your Child's Growth</h2>
+      <p class="section-sub">From toddlers to young learners — we have a program crafted around your child's unique developmental needs.</p>
+    </div>
+    <div class="programs-grid">
+      <div class="program-card pc-1 reveal reveal-delay-1">
+        <div class="prog-icon-wrap">👶</div>
+        <div class="prog-age">Age: 1–2 Years</div>
+        <h3 class="prog-title">Playgroup</h3>
+        <p class="prog-desc">A gentle introduction to the world outside home. Focused on sensory play, social bonding, and building confidence in a cozy, caring environment.</p>
+        <ul class="prog-features">
+          <li>Sensory & motor skill play</li>
+          <li>Small group of 6–8 kids</li>
+          <li>Flexible half-day timing</li>
+          <li>Parent orientation sessions</li>
+        </ul>
+      </div>
+      <div class="program-card pc-2 reveal reveal-delay-2">
+        <div class="prog-icon-wrap">🎒</div>
+        <div class="prog-age">Age: 2.5–5 Years</div>
+        <h3 class="prog-title">Preschool (Nursery–KG)</h3>
+        <p class="prog-desc">Our flagship program blending the best of Montessori and play-based learning. Children develop language, numeracy, and social-emotional skills joyfully.</p>
+        <ul class="prog-features">
+          <li>Montessori-inspired curriculum</li>
+          <li>Phonics & early numeracy</li>
+          <li>CBSE / ICSE school prep</li>
+          <li>Progress reports & PTMs</li>
+        </ul>
+      </div>
+      <div class="program-card pc-3 reveal reveal-delay-3">
+        <div class="prog-icon-wrap">🌙</div>
+        <div class="prog-age">Age: 1–10 Years</div>
+        <h3 class="prog-title">Full-Day Daycare</h3>
+        <p class="prog-desc">Safe, stimulating full-day care for working parents. Children enjoy structured learning, play, meals, and rest in a homely, supervised setting.</p>
+        <ul class="prog-features">
+          <li>7 AM – 8 PM flexible hours</li>
+          <li>3 nutritious meals included</li>
+          <li>Nap time & hygiene care</li>
+          <li>Daily WhatsApp updates</li>
+        </ul>
+      </div>
+      <div class="program-card pc-4 reveal reveal-delay-1">
+        <div class="prog-icon-wrap">🎨</div>
+        <div class="prog-age">Age: 3–10 Years</div>
+        <h3 class="prog-title">Activity Classes</h3>
+        <p class="prog-desc">Weekend and after-school enrichment classes designed to ignite hidden talents and develop well-rounded personalities in every child.</p>
+        <ul class="prog-features">
+          <li>Drawing & Craft</li>
+          <li>Dance & Yoga for Kids</li>
+          <li>Storytelling & Drama</li>
+          <li>Chess & STEM Puzzles</li>
+        </ul>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:40px;" class="reveal">
+      <a href="#contact" class="btn btn-primary">Enquire About Programs →</a>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="section" id="why">
+  <div class="container">
+    <div class="why-header reveal">
+      <div class="section-tag">Why Parents Love Us</div>
+      <h2 class="section-title">Everything a Parent Could Ask For</h2>
+      <p class="section-sub">We've built Little Blooms around one belief: a happy, safe child learns best. Every decision we make is with your child in mind.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card reveal reveal-delay-1">
+        <div class="why-icon wi-1">📹</div>
+        <h4>Live CCTV Access</h4>
+        <p>Parents can view classroom feeds anytime through our secure parent app — complete peace of mind throughout the day.</p>
+      </div>
+      <div class="why-card reveal reveal-delay-2">
+        <div class="why-icon wi-2">👩‍🏫</div>
+        <h4>Trained Educators</h4>
+        <p>All teachers hold early childhood education certifications and attend regular CPD workshops for continuous growth.</p>
+      </div>
+      <div class="why-card reveal reveal-delay-3">
+        <div class="why-icon wi-3">🍽️</div>
+        <h4>Fresh Daily Meals</h4>
+        <p>Nutritionist-designed, freshly prepared meals and snacks — no packed junk food, just healthy home-style cooking.</p>
+      </div>
+      <div class="why-card reveal reveal-delay-4">
+        <div class="why-icon wi-4">🚌</div>
+        <h4>Safe Transport</h4>
+        <p>GPS-tracked school vans with trained attendants and seat belts for every child on all routes across the city.</p>
+      </div>
+      <div class="why-card reveal reveal-delay-1">
+        <div class="why-icon wi-5">📱</div>
+        <h4>Daily Parent Updates</h4>
+        <p>Receive WhatsApp photos, videos, and activity reports every day so you never miss a single moment of joy.</p>
+      </div>
+      <div class="why-card reveal reveal-delay-2">
+        <div class="why-icon wi-6">🧼</div>
+        <h4>Hygiene First</h4>
+        <p>Classrooms, toys, and bathrooms are sanitized twice daily. Hand-washing is a fun ritual every child loves here.</p>
+      </div>
+      <div class="why-card reveal reveal-delay-3">
+        <div class="why-icon wi-7">🎯</div>
+        <h4>Individual Attention</h4>
+        <p>Low student-teacher ratio (8:1) ensures every child gets personalized guidance, care, and encouragement daily.</p>
+      </div>
+      <div class="why-card reveal reveal-delay-4">
+        <div class="why-icon wi-8">❤️</div>
+        <h4>Inclusive & Diverse</h4>
+        <p>We celebrate all festivals, cultures, and abilities — building empathy and respect from the very first day.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section" id="gallery">
+  <div class="container">
+    <div class="gallery-header reveal">
+      <div class="section-tag">Our World</div>
+      <h2 class="section-title">A Glimpse Inside<br>Little Blooms</h2>
+      <p class="section-sub" style="margin:0 auto;">Every corner of our school is designed for joy, discovery, and wonder.</p>
+    </div>
+    <div class="gallery-grid">
+      <div class="g-cell g-large g1 reveal" data-label="Happy Classrooms">
+        <div class="g-cell-inner">
+          <div class="g-emoji">🏫</div>
+          <div class="g-lbl">Bright, Colorful Classrooms</div>
+        </div>
+      </div>
+      <div class="g-cell g-tall g2 reveal reveal-delay-1" data-label="Outdoor Play">
+        <div class="g-cell-inner">
+          <div class="g-emoji">🛝</div>
+          <div class="g-lbl">Outdoor Play Area</div>
+        </div>
+      </div>
+      <div class="g-cell g3 reveal reveal-delay-2" data-label="Art & Craft">
+        <div class="g-cell-inner">
+          <div class="g-emoji">🎨</div>
+          <div class="g-lbl">Art & Craft Corner</div>
+        </div>
+      </div>
+      <div class="g-cell g4 reveal reveal-delay-3" data-label="Storytime">
+        <div class="g-cell-inner">
+          <div class="g-emoji">📚</div>
+          <div class="g-lbl">Storytime & Reading</div>
+        </div>
+      </div>
+      <div class="g-cell g5 reveal reveal-delay-1" data-label="Mealtime">
+        <div class="g-cell-inner">
+          <div class="g-emoji">🍱</div>
+          <div class="g-lbl">Nutrition & Mealtime</div>
+        </div>
+      </div>
+      <div class="g-cell g6 reveal reveal-delay-2" data-label="Dance & Music">
+        <div class="g-cell-inner">
+          <div class="g-emoji">🎵</div>
+          <div class="g-lbl">Dance & Music</div>
+        </div>
+      </div>
+      <div class="g-cell g7 reveal reveal-delay-3" data-label="Annual Day">
+        <div class="g-cell-inner">
+          <div class="g-emoji">🎭</div>
+          <div class="g-lbl">Annual Day & Events</div>
+        </div>
+      </div>
+    </div>
+    <p style="text-align:center;margin-top:24px;color:var(--text-lt);font-size:0.9rem;font-weight:600;" class="reveal">
+      📸 See more on our 
+      <a href="https://www.instagram.com" target="_blank" style="color:var(--orange);text-decoration:none;font-weight:700;">Instagram →</a>
+    </p>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section" id="testimonials">
+  <div class="container">
+    <div class="testi-header reveal">
+      <div class="section-tag">Parent Stories</div>
+      <h2 class="section-title">What Our Parents Say</h2>
+      <p class="section-sub" style="margin:0 auto;">Real words from the families who trust us with their most precious little ones.</p>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card reveal reveal-delay-1">
+        <div class="stars-row">
+          <span class="star-icon">⭐</span><span class="star-icon">⭐</span><span class="star-icon">⭐</span><span class="star-icon">⭐</span><span class="star-icon">⭐</span>
+        </div>
+        <p class="testi-text">"Joining Little Blooms was the best decision we made for our daughter. She went from being extremely shy to confidently performing on stage at the Annual Day. The teachers genuinely care about each child — not just academics."</p>
+        <div class="testi-author">
+          <div class="testi-avatar av1">👩</div>
+          <div>
+            <div class="testi-name">Priya Sharma</div>
+            <div class="testi-role">Mother of Aanya, Age 4 · Pune</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card reveal reveal-delay-2">
+        <div class="stars-row">
+          <span class="star-icon">⭐</span><span class="star-icon">⭐</span><span class="star-icon">⭐</span><span class="star-icon">⭐</span><span class="star-icon">⭐</span>
+        </div>
+        <p class="testi-text">"As a working couple, we were worried about daycare, but Little Blooms gave us full confidence. The CCTV app, the daily WhatsApp updates with photos, the nutritious food — everything is top class. My son loves going every morning!"</p>
+        <div class="testi-author">
+          <div class="testi-avatar av2">👨</div>
+          <div>
+            <div class="testi-name">Rajesh & Meena Patil</div>
+            <div class="testi-role">Parents of Aarav, Age 3 · Baner</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card reveal reveal-delay-3">
+        <div class="stars-row">
+          <span class="star-icon">⭐</span><span class="star-icon">⭐</span><span class="star-icon">⭐</span><span class="star-icon">⭐</span><span class="star-icon">⭐</span>
+        </div>
+        <p class="testi-text">"The activity classes here are exceptional. My 6-year-old has discovered a love for chess and drawing that we had no idea about. The small class sizes ensure each child gets real attention. Highly recommend to every parent in Pune!"</p>
+        <div class="testi-author">
+          <div class="testi-avatar av3">👩</div>
+          <div>
+            <div class="testi-name">Deepa Nair</div>
+            <div class="testi-role">Mother of Kabir, Age 6 · Kothrud</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Rating summary -->
+    <div style="display:flex;justify-content:center;margin-top:48px;" class="reveal">
+      <div style="background:white;border-radius:var(--radius-xl);padding:28px 48px;box-shadow:var(--shadow-md);display:flex;align-items:center;gap:40px;flex-wrap:wrap;justify-content:center;border:2px solid rgba(255,217,61,0.25);">
+        <div style="text-align:center;">
+          <div style="font-family:var(--font-head);font-size:3.5rem;font-weight:800;color:var(--dark);line-height:1;">4.9</div>
+          <div style="display:flex;gap:3px;justify-content:center;margin:4px 0;">⭐⭐⭐⭐⭐</div>
+          <div style="font-size:0.82rem;color:var(--text-lt);font-weight:600;">Average Rating</div>
+        </div>
+        <div style="width:1px;height:70px;background:#E8E8F0;"></div>
+        <div style="text-align:center;">
+          <div style="font-family:var(--font-head);font-size:3.5rem;font-weight:800;color:var(--dark);line-height:1;">200+</div>
+          <div style="font-size:0.82rem;color:var(--text-lt);font-weight:600;margin-top:8px;">Google Reviews</div>
+        </div>
+        <div style="width:1px;height:70px;background:#E8E8F0;"></div>
+        <div style="text-align:center;">
+          <div style="font-family:var(--font-head);font-size:3.5rem;font-weight:800;color:var(--dark);line-height:1;">98%</div>
+          <div style="font-size:0.82rem;color:var(--text-lt);font-weight:600;margin-top:8px;">Recommend Us</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section" id="contact">
+  <div class="container">
+    <div class="contact-grid">
+      <!-- Info column -->
+      <div class="reveal">
+        <div class="section-tag">Get in Touch</div>
+        <h2 style="color:var(--dark);margin-bottom:14px;">Come Visit Us &<br>See the Magic</h2>
+        <p style="color:var(--text-lt);margin-bottom:32px;max-width:420px;">We'd love to meet you and your little one. Schedule a free campus tour and see why hundreds of Pune families trust Little Blooms.</p>
+
+        <div class="contact-item">
+          <div class="ci-icon ci-1">📍</div>
+          <div>
+            <div class="ci-title">Address</div>
+            <div class="ci-value">23, Sunshine Society, Baner Road,<br>Pune, Maharashtra – 411045</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="ci-icon ci-2">📞</div>
+          <div>
+            <div class="ci-title">Phone</div>
+            <a href="tel:+919876543210" class="ci-value">+91 98765 43210</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="ci-icon ci-3">💬</div>
+          <div>
+            <div class="ci-title">WhatsApp</div>
+            <a href="https://wa.me/919876543210" target="_blank" class="ci-value">+91 98765 43210</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="ci-icon ci-4">🕐</div>
+          <div>
+            <div class="ci-title">School Hours</div>
+            <div class="ci-value">Mon – Sat: 7:00 AM – 8:00 PM</div>
+          </div>
+        </div>
+
+        <!-- Map placeholder -->
+        <div class="map-placeholder" onclick="window.open('https://maps.google.com','_blank')">
+          <div class="map-icon">📍</div>
+          <p>View on Google Maps</p>
+          <p style="font-size:0.78rem;color:#A0A0B8;">Baner Road, Pune</p>
+        </div>
+
+        <div style="display:flex;gap:12px;margin-top:24px;flex-wrap:wrap;">
+          <a href="https://wa.me/919876543210?text=Hi%2C%20I%27d%20like%20to%20schedule%20a%20school%20visit." target="_blank" class="btn btn-whatsapp">
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            WhatsApp Us
+          </a>
+          <a href="tel:+919876543210" class="btn btn-outline">📞 Call Now</a>
+        </div>
+      </div>
+
+      <!-- Form -->
+      <div class="reveal reveal-delay-2">
+        <div class="contact-form-wrap">
+          <div class="form-title">📋 Enquiry Form</div>
+          <div class="form-sub">Fill in your details and we'll get back to you within 2 hours.</div>
+          <div id="formSuccess" style="display:none;background:linear-gradient(135deg,#C8F7C5,#6BCB77);padding:16px 20px;border-radius:var(--radius-md);margin-bottom:20px;font-weight:700;color:#1A4D20;text-align:center;">
+            ✅ Thank you! We'll reach out to you on WhatsApp shortly.
+          </div>
+          <div id="enquiryForm">
+            <div class="form-row">
+              <div class="form-field">
+                <label>Parent's Name *</label>
+                <input type="text" id="parentName" placeholder="Eg: Priya Sharma" />
+              </div>
+              <div class="form-field">
+                <label>Child's Name *</label>
+                <input type="text" id="childName" placeholder="Eg: Aanya" />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-field">
+                <label>Phone Number *</label>
+                <input type="tel" id="phone" placeholder="+91 98765 43210" />
+              </div>
+              <div class="form-field">
+                <label>Child's Age *</label>
+                <select id="age">
+                  <option value="">Select age</option>
+                  <option>1 – 2 years (Playgroup)</option>
+                  <option>2.5 – 3 years (Nursery)</option>
+                  <option>3 – 4 years (LKG)</option>
+                  <option>4 – 5 years (UKG)</option>
+                  <option>5 – 10 years (Daycare / Activities)</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-field">
+              <label>Program Interested In</label>
+              <select id="program">
+                <option value="">Select program</option>
+                <option>Playgroup</option>
+                <option>Preschool (Nursery–KG)</option>
+                <option>Full-Day Daycare</option>
+                <option>Activity Classes</option>
+                <option>Not sure yet</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label>Your Message</label>
+              <textarea id="message" placeholder="Any specific questions or requirements? We'd love to hear..."></textarea>
+            </div>
+            <button class="form-submit" onclick="submitForm()">
+              Send Enquiry 🚀
+            </button>
+            <p class="form-note">🔒 Your data is private. We never share your information.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="nav-logo">
+          <div class="nav-logo-icon">🌸</div>
+          <div class="nav-logo-text">Little <span>Blooms</span></div>
+        </a>
+        <p>Nurturing curious minds and happy hearts since 2017. We believe every child deserves a joyful start to their learning journey.</p>
+        <div class="footer-social">
+          <a href="https://wa.me/919876543210" target="_blank" class="soc-btn soc-1">
+            <svg width="18" height="18" fill="white" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          </a>
+          <a href="https://www.instagram.com" target="_blank" class="soc-btn soc-2" style="font-size:1rem;">📸</a>
+          <a href="https://www.facebook.com" target="_blank" class="soc-btn soc-3" style="font-size:1rem;">f</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#programs">Programs</a></li>
+          <li><a href="#why">Why Choose Us</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+          <li><a href="#contact">Admissions</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Programs</h4>
+        <ul>
+          <li><a href="#programs">Playgroup (1–2 yrs)</a></li>
+          <li><a href="#programs">Nursery & LKG</a></li>
+          <li><a href="#programs">UKG & Kindergarten</a></li>
+          <li><a href="#programs">Full Day Daycare</a></li>
+          <li><a href="#programs">Activity Classes</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+919876543210">📞 +91 98765 43210</a></li>
+          <li><a href="https://wa.me/919876543210" target="_blank">💬 WhatsApp</a></li>
+          <li><a href="mailto:hello@littleblooms.in">✉️ hello@littleblooms.in</a></li>
+          <li><a href="#contact">📍 Baner, Pune</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Little Blooms Preschool & Daycare. All rights reserved.</span>
+      <span style="display:flex;gap:16px;">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms</a>
+        <a href="#contact">Admissions →</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<!-- STICKY BUTTONS -->
+<div class="sticky-wa">
+  <a href="tel:+919876543210" class="call-btn" title="Call Us">📞</a>
+  <a href="https://wa.me/919876543210?text=Hi%2C%20I'm%20interested%20in%20Little%20Blooms%20Preschool.%20Please%20share%20more%20details." target="_blank" class="wa-btn" title="WhatsApp Us">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+    </svg>
+  </a>
+</div>
+
+<script>
+  // ========================
+  // NAVBAR SCROLL
+  // ========================
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 20);
+  });
+
+  // ========================
+  // MOBILE MENU
+  // ========================
+  const hamburger = document.getElementById('hamburger');
+  const mobileNav = document.getElementById('mobileNav');
+  let mobileOpen = false;
+  hamburger.addEventListener('click', () => {
+    mobileOpen = !mobileOpen;
+    mobileNav.style.display = mobileOpen ? 'block' : 'none';
+    hamburger.querySelectorAll('span')[0].style.transform = mobileOpen ? 'rotate(45deg) translate(5px,5px)' : '';
+    hamburger.querySelectorAll('span')[1].style.opacity = mobileOpen ? '0' : '1';
+    hamburger.querySelectorAll('span')[2].style.transform = mobileOpen ? 'rotate(-45deg) translate(5px,-5px)' : '';
+  });
+  function closeMobileNav() {
+    mobileOpen = false;
+    mobileNav.style.display = 'none';
+    hamburger.querySelectorAll('span')[0].style.transform = '';
+    hamburger.querySelectorAll('span')[1].style.opacity = '1';
+    hamburger.querySelectorAll('span')[2].style.transform = '';
+  }
+  document.addEventListener('click', (e) => {
+    if (mobileOpen && !mobileNav.contains(e.target) && !hamburger.contains(e.target)) {
+      closeMobileNav();
+    }
+  });
+
+  // ========================
+  // SCROLL REVEAL
+  // ========================
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  reveals.forEach(el => observer.observe(el));
+
+  // ========================
+  // COUNTER ANIMATION
+  // ========================
+  function animateCounter(el, target, suffix = '') {
+    let start = 0;
+    const duration = 1500;
+    const step = target / (duration / 16);
+    const timer = setInterval(() => {
+      start += step;
+      if (start >= target) { start = target; clearInterval(timer); }
+      el.textContent = Math.floor(start) + suffix;
+    }, 16);
+  }
+  const statsObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const nums = entry.target.querySelectorAll('.stat-num');
+        const targets = [500, 8, 15];
+        const suffixes = ['+', '+', '+'];
+        nums.forEach((num, i) => {
+          if (i < 3) animateCounter(num, targets[i], suffixes[i]);
+        });
+        statsObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.5 });
+  const statsEl = document.querySelector('.hero-stats');
+  if (statsEl) statsObserver.observe(statsEl);
+
+  // ========================
+  // FORM SUBMIT
+  // ========================
+  function submitForm() {
+    const name = document.getElementById('parentName').value.trim();
+    const phone = document.getElementById('phone').value.trim();
+    const childName = document.getElementById('childName').value.trim();
+    const program = document.getElementById('program').value;
+    if (!name || !phone) {
+      alert('Please fill in your name and phone number.');
+      return;
+    }
+    if (phone.replace(/\D/g, '').length < 10) {
+      alert('Please enter a valid 10-digit phone number.');
+      return;
+    }
+    // In production, replace with actual form submission / API call
+    const msg = encodeURIComponent(
+      `Hi! I'm ${name}, parent of ${childName || 'my child'}. I'd like to enquire about *${program || 'admissions'}* at Little Blooms. My contact: ${phone}`
+    );
+    window.open(`https://wa.me/919876543210?text=${msg}`, '_blank');
+    document.getElementById('formSuccess').style.display = 'block';
+    document.getElementById('enquiryForm').style.opacity = '0.5';
+    document.getElementById('enquiryForm').style.pointerEvents = 'none';
+    setTimeout(() => {
+      document.getElementById('enquiryForm').style.opacity = '1';
+      document.getElementById('enquiryForm').style.pointerEvents = 'auto';
+      document.getElementById('formSuccess').style.display = 'none';
+      document.getElementById('parentName').value = '';
+      document.getElementById('childName').value = '';
+      document.getElementById('phone').value = '';
+      document.getElementById('message').value = '';
+    }, 6000);
+  }
+
+  // ========================
+  // SMOOTH ACTIVE NAV LINK
+  // ========================
+  const sections = document.querySelectorAll('section[id], footer');
+  const navLinks = document.querySelectorAll('.nav-links a');
+  window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(s => {
+      if (window.scrollY >= s.offsetTop - 120) current = s.getAttribute('id');
+    });
+    navLinks.forEach(a => {
+      a.style.color = '';
+      if (a.getAttribute('href') === '#' + current) a.style.color = 'var(--orange)';
+    });
+  });
+</script>
+</body>
+</html>
